@@ -1,4 +1,4 @@
-#!/user/bin/env bash
+#!/usr/bin/env bash
 # Exit immediately if any command fails
 set -o errexit
 
