@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: healthcare-portal
+    env: python
+    rootDir: healthcare portal
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn healthcare_project.wsgi:application"
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEBUG
+        value: "False"
+      - key: WEB_CONCURRENCY
+        value: "4"
